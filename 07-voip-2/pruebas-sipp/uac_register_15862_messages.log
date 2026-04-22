@@ -1,0 +1,63 @@
+----------------------------------------------- 2026-04-20T18:37:52.904639Z
+UDP message sent [355] bytes:
+
+REGISTER sip:192.168.1.84:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.1.84:5061;branch=z9hG4bK-15862-1-0
+From: sip:alumno@192.168.1.84:5061;tag=15862SIPpTag001
+To: sip:alumno@192.168.1.84:5061
+Call-ID: 1-15862@192.168.1.84
+CSeq: 1 REGISTER
+Contact: sip:alumno@192.168.1.84:5061
+Max-Forwards: 10
+Expires: 120
+User-Agent: SIPp/3smi
+Content-Length: 0
+
+
+----------------------------------------------- 2026-04-20T18:37:52.908580Z
+UDP message received [475] bytes:
+
+SIP/2.0 401 Unauthorized
+Via: SIP/2.0/UDP 192.168.1.84:5061;rport=5061;received=192.168.1.84;branch=z9hG4bK-15862-1-0
+Call-ID: 1-15862@192.168.1.84
+From: <sip:alumno@192.168.1.84>;tag=15862SIPpTag001
+To: <sip:alumno@192.168.1.84>;tag=z9hG4bK-15862-1-0
+CSeq: 1 REGISTER
+WWW-Authenticate: Digest realm="asterisk",nonce="1776710272/d34b31e772fb5d0b44ae5e34cd940943",opaque="0064af172c084215",algorithm=MD5,qop="auth"
+Server: FPBX-16.0.40.7(20.5.2)
+Content-Length:  0
+
+
+----------------------------------------------- 2026-04-20T18:37:52.908812Z
+UDP message sent [616] bytes:
+
+REGISTER sip:192.168.1.84:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.1.84:5061;branch=z9hG4bK-15862-1-3
+From: sip:alumno@192.168.1.84:5061;tag=15862SIPpTag001
+To: sip:alumno@192.168.1.84:5061
+Call-ID: 1-15862@192.168.1.84
+CSeq: 2 REGISTER
+Contact: sip:alumno@192.168.1.84:5061
+Authorization: Digest username="alumno",realm="asterisk",cnonce="2b561427",nc=00000001,qop=auth,uri="sip:192.168.1.84:5060",nonce="1776710272/d34b31e772fb5d0b44ae5e34cd940943",response="4afb73aa0bc47dad3081f4cc921880e2",algorithm=MD5,opaque="0064af172c084215"
+Max-Forwards: 10
+Expires: 120
+User-Agent: SIPp/3smi
+Content-Length: 0
+
+
+----------------------------------------------- 2026-04-20T18:37:52.911549Z
+UDP message received [423] bytes:
+
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.1.84:5061;rport=5061;received=192.168.1.84;branch=z9hG4bK-15862-1-3
+Call-ID: 1-15862@192.168.1.84
+From: <sip:alumno@192.168.1.84>;tag=15862SIPpTag001
+To: <sip:alumno@192.168.1.84>;tag=z9hG4bK-15862-1-3
+CSeq: 2 REGISTER
+Date: Mon, 20 Apr 2026 18:37:52 GMT
+Contact: <sip:alumno@192.168.1.84:5061>;expires=119
+Expires: 120
+Server: FPBX-16.0.40.7(20.5.2)
+Content-Length:  0
+
+

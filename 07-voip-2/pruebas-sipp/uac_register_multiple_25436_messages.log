@@ -1,0 +1,126 @@
+----------------------------------------------- 2026-04-20T19:00:26.356567Z
+UDP message sent [355] bytes:
+
+REGISTER sip:192.168.1.84:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.1.84:5061;branch=z9hG4bK-25436-1-0
+From: sip:alumno@192.168.1.84:5061;tag=25436SIPpTag001
+To: sip:alumno@192.168.1.84:5061
+Call-ID: 1-25436@192.168.1.84
+CSeq: 1 REGISTER
+Contact: sip:alumno@192.168.1.84:5061
+Max-Forwards: 10
+Expires: 120
+User-Agent: SIPp/3smi
+Content-Length: 0
+
+
+----------------------------------------------- 2026-04-20T19:00:26.359303Z
+UDP message received [475] bytes:
+
+SIP/2.0 401 Unauthorized
+Via: SIP/2.0/UDP 192.168.1.84:5061;rport=5061;received=192.168.1.84;branch=z9hG4bK-25436-1-0
+Call-ID: 1-25436@192.168.1.84
+From: <sip:alumno@192.168.1.84>;tag=25436SIPpTag001
+To: <sip:alumno@192.168.1.84>;tag=z9hG4bK-25436-1-0
+CSeq: 1 REGISTER
+WWW-Authenticate: Digest realm="asterisk",nonce="1776711626/f90d4f948a348a448fe0ccd31eb10349",opaque="44d1e3206b8da28a",algorithm=MD5,qop="auth"
+Server: FPBX-16.0.40.7(20.5.2)
+Content-Length:  0
+
+
+----------------------------------------------- 2026-04-20T19:00:26.361107Z
+UDP message sent [615] bytes:
+
+REGISTER sip:192.168.1.84:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.1.84:5061;branch=z9hG4bK-25436-1-3
+From: sip:alumno@192.168.1.84:5061;tag=25436SIPpTag001
+To: sip:alumno@192.168.1.84:5061
+Call-ID: 1-25436@192.168.1.84
+CSeq: 2 REGISTER
+Contact: sip:alumno@192.168.1.84:5061
+Authorization: Digest username="alumno",realm="asterisk",cnonce="67143d2",nc=00000001,qop=auth,uri="sip:192.168.1.84:5060",nonce="1776711626/f90d4f948a348a448fe0ccd31eb10349",response="cdc7e0f18206815ad6f94af0956fab54",algorithm=MD5,opaque="44d1e3206b8da28a"
+Max-Forwards: 10
+Expires: 120
+User-Agent: SIPp/3smi
+Content-Length: 0
+
+
+----------------------------------------------- 2026-04-20T19:00:26.361266Z
+UDP message sent [349] bytes:
+
+REGISTER sip:192.168.1.84:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.1.84:5061;branch=z9hG4bK-25436-2-0
+From: sip:2000@192.168.1.84:5061;tag=25436SIPpTag002
+To: sip:2000@192.168.1.84:5061
+Call-ID: 2-25436@192.168.1.84
+CSeq: 1 REGISTER
+Contact: sip:2000@192.168.1.84:5061
+Max-Forwards: 10
+Expires: 120
+User-Agent: SIPp/3smi
+Content-Length: 0
+
+
+----------------------------------------------- 2026-04-20T19:00:26.399414Z
+UDP message received [471] bytes:
+
+SIP/2.0 401 Unauthorized
+Via: SIP/2.0/UDP 192.168.1.84:5061;rport=5061;received=192.168.1.84;branch=z9hG4bK-25436-2-0
+Call-ID: 2-25436@192.168.1.84
+From: <sip:2000@192.168.1.84>;tag=25436SIPpTag002
+To: <sip:2000@192.168.1.84>;tag=z9hG4bK-25436-2-0
+CSeq: 1 REGISTER
+WWW-Authenticate: Digest realm="asterisk",nonce="1776711626/f90d4f948a348a448fe0ccd31eb10349",opaque="5ffc509f76799a5f",algorithm=MD5,qop="auth"
+Server: FPBX-16.0.40.7(20.5.2)
+Content-Length:  0
+
+
+----------------------------------------------- 2026-04-20T19:00:26.399735Z
+UDP message sent [607] bytes:
+
+REGISTER sip:192.168.1.84:5060 SIP/2.0
+Via: SIP/2.0/UDP 192.168.1.84:5061;branch=z9hG4bK-25436-2-3
+From: sip:2000@192.168.1.84:5061;tag=25436SIPpTag002
+To: sip:2000@192.168.1.84:5061
+Call-ID: 2-25436@192.168.1.84
+CSeq: 2 REGISTER
+Contact: sip:2000@192.168.1.84:5061
+Authorization: Digest username="2000",realm="asterisk",cnonce="de0bea6",nc=00000001,qop=auth,uri="sip:192.168.1.84:5060",nonce="1776711626/f90d4f948a348a448fe0ccd31eb10349",response="a45b4b615eedada8b89698bcf03c5ef2",algorithm=MD5,opaque="5ffc509f76799a5f"
+Max-Forwards: 10
+Expires: 120
+User-Agent: SIPp/3smi
+Content-Length: 0
+
+
+----------------------------------------------- 2026-04-20T19:00:26.401135Z
+UDP message received [423] bytes:
+
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.1.84:5061;rport=5061;received=192.168.1.84;branch=z9hG4bK-25436-1-3
+Call-ID: 1-25436@192.168.1.84
+From: <sip:alumno@192.168.1.84>;tag=25436SIPpTag001
+To: <sip:alumno@192.168.1.84>;tag=z9hG4bK-25436-1-3
+CSeq: 2 REGISTER
+Date: Mon, 20 Apr 2026 19:00:26 GMT
+Contact: <sip:alumno@192.168.1.84:5061>;expires=119
+Expires: 120
+Server: FPBX-16.0.40.7(20.5.2)
+Content-Length:  0
+
+
+----------------------------------------------- 2026-04-20T19:00:26.432994Z
+UDP message received [417] bytes:
+
+SIP/2.0 200 OK
+Via: SIP/2.0/UDP 192.168.1.84:5061;rport=5061;received=192.168.1.84;branch=z9hG4bK-25436-2-3
+Call-ID: 2-25436@192.168.1.84
+From: <sip:2000@192.168.1.84>;tag=25436SIPpTag002
+To: <sip:2000@192.168.1.84>;tag=z9hG4bK-25436-2-3
+CSeq: 2 REGISTER
+Date: Mon, 20 Apr 2026 19:00:26 GMT
+Contact: <sip:2000@192.168.1.84:5061>;expires=119
+Expires: 120
+Server: FPBX-16.0.40.7(20.5.2)
+Content-Length:  0
+
+

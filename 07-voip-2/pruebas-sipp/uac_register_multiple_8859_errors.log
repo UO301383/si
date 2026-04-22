@@ -1,0 +1,4 @@
+The following events occurred:
+2026-04-20	19:36:01.877269	1776713761.877269: getaddrinfo failed: Temporary failure in name resolution
+2026-04-20	19:36:01.877358	1776713761.877358: Unknown remote host 'IP_ESTATICA'.
+Use 'sipp -h' for details
